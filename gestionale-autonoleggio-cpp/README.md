@@ -1,4 +1,4 @@
-Gestione Parco Mezzi – Autonoleggio (C++)
+Gestione Autonoleggio (C++)
 
 Applicazione console in C++ per la gestione del parco mezzi di una società di autonoleggio, sviluppata come progetto didattico durante il percorso di studi in Informatica e Telecomunicazioni (ITIS).
 
